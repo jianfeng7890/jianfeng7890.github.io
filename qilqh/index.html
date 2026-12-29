@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>象棋残局破解</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --card: #fffaf1;
+  --text: #2b241c;
+  --muted: #6d6256;
+  --line: rgba(92, 64, 40, 0.16);
+  --accent: #9c3b24;
+  --pine: #1e5c4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1814;
+    --card: #26211b;
+    --text: #f6efe4;
+    --muted: #cbbba8;
+    --line: rgba(246, 239, 228, 0.14);
+    --accent: #e39a72;
+    --pine: #8fcdb8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
+    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); margin: 0; }
+.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
+.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
+.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
+.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
+.app-footer p { margin: 4px 0; }
+.footer-links { margin-top: 18px !important; font-size: 15px; }
+.footer-links a { text-decoration: none; color: var(--pine); }
+.footer-links a:hover { text-decoration: underline; }
+.footer-links .sep { color: var(--muted); margin: 0 10px; }
+.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 640px) {
+  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+}
+.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+h1 .app-store-link { display: inline; }
+.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首页</a>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/%E8%B1%A1%E6%A3%8B%E6%AE%8B%E5%B1%80%E7%A0%B4%E8%A7%A3/id6794621706?uo=4" target="_blank" rel="noopener" aria-label="象棋残局破解 App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/a8/e2/45a8e264-2dd7-965b-44f0-e9bb319ef64f/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="象棋残局破解 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/%E8%B1%A1%E6%A3%8B%E6%AE%8B%E5%B1%80%E7%A0%B4%E8%A7%A3/id6794621706?uo=4" target="_blank" rel="noopener">象棋残局破解</a></h1>
+    <p class="meta">中国象棋，残局闯关，人机双人对决，学习棋谱 · 版本 2.0 · 更新于 2026-12-10</p>
+  </div>
+</div>
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/85SbJKxuIF1oT62sNZABqw/1242x2688bb.jpg" alt="象棋残局破解 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/cCUDWZpetoISRqivkYfaGA/1242x2688bb.jpg" alt="象棋残局破解 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/ZSbyCOCS64hC8_1Rdeeaew/1242x2688bb.jpg" alt="象棋残局破解 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+<p class="app-desc">象棋谱，面向初学者的中国象棋本地学习应用。从「读懂棋子」出发，用互动教程、棋子图鉴、术语库与知识测验，带你系统掌握走法、规则、杀法与开局思路。
+
+【为什么选象棋学堂】
+• 全程本地：学习功能可完全离线使用
+• 无需账号：不注册、不登录
+• 清爽专注：无广告、无内购、无联网对战
+• 隐私友好：不收集、不上传个人信息，进度仅保存在本机
+
+【学堂 · 42 关互动教程】
+六大章节循序渐进，顺序解锁：
+• 读懂棋子：弄清车马炮仕相兵将的职责与走法
+• 基本规则：吃子、九宫、将军与应将
+• 简单杀法：用少量棋子完成杀局
+• 开局示范：跟走经典开局思路
+• 中局配合：车马炮联攻与常见手段
+• 实用残局：少卒少子时的胜和判断
+
+引导关与试走关结合，支持示范、悔棋与三星评价。首页还有继续学习、每日棋理、本周关卡与三星挑战。
+
+【棋子图鉴】
+七种棋子完整图鉴：走法详解、互动棋盘试看合法点、学习要点、常见误区与经典用法，配合系统语音讲解更易理解。
+
+【工具箱 · 全部本地可用】
+• 自由棋盘：对弈走子、摆子、着法记录
+• 象棋时钟：局时 + 步时，适合同机双人对坐
+• 子力天平：子力分差估算与计数
+• 开局锦囊：当头炮、屏风马、仙人指路等经典开局
+• 记忆闪卡：棋子与术语翻转记忆
+• 坐标速查：点格识坐标与找格挑战
+• 术语库：规则、战术、开局等术语详解与收藏
+
+【知识测验 · 33 题】
+支持今日测验、十题闯关、限时挑战、完整题库、错题本与分类专项，检验你是否真正读懂棋子与规则。
+
+【适合谁】
+想学中国象棋、却不知从哪下手的初学者；希望离线、安静、系统入门的孩子与成人；需要图鉴、术语与本地练习工具的学习者。
+
+【请知悉】
+本应用不提供联网对战、账号系统或应用内购买。学习进度仅保存在当前设备，卸载、换机或重置后无法自动恢复。内容供学习参考，不构成专业培训承诺。
+
+支持与反馈：jianfeng7890@126.com
+隐私政策与支持页请见 App Store 产品页链接。</p>
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
+  <p class="footer-links"><a href="https://xiangqijiaocheng-privacy.surge.sh" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a href="https://xiangqijiaocheng-support.surge.sh" target="_blank" rel="noopener">支持</a></p>
+</footer>
+</main>
+</body>
+</html>

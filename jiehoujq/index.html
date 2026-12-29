@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>黄历万年历-黄道吉日 紫薇斗数 八字排盘</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --card: #fffaf1;
+  --text: #2b241c;
+  --muted: #6d6256;
+  --line: rgba(92, 64, 40, 0.16);
+  --accent: #9c3b24;
+  --pine: #1e5c4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1814;
+    --card: #26211b;
+    --text: #f6efe4;
+    --muted: #cbbba8;
+    --line: rgba(246, 239, 228, 0.14);
+    --accent: #e39a72;
+    --pine: #8fcdb8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
+    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); margin: 0; }
+.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
+.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
+.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
+.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
+.app-footer p { margin: 4px 0; }
+.footer-links { margin-top: 18px !important; font-size: 15px; }
+.footer-links a { text-decoration: none; color: var(--pine); }
+.footer-links a:hover { text-decoration: underline; }
+.footer-links .sep { color: var(--muted); margin: 0 10px; }
+.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 640px) {
+  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+}
+.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+h1 .app-store-link { display: inline; }
+.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首页</a>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/%E9%BB%84%E5%8E%86%E4%B8%87%E5%B9%B4%E5%8E%86-%E9%BB%84%E9%81%93%E5%90%89%E6%97%A5-%E7%B4%AB%E8%96%87%E6%96%97%E6%95%B0-%E5%85%AB%E5%AD%97%E6%8E%92%E7%9B%98/id6803013826?uo=4" target="_blank" rel="noopener" aria-label="黄历万年历-黄道吉日 紫薇斗数 八字排盘 App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/76/05/40760597-d65b-9485-ae68-c59131f8eea5/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="黄历万年历-黄道吉日 紫薇斗数 八字排盘 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/%E9%BB%84%E5%8E%86%E4%B8%87%E5%B9%B4%E5%8E%86-%E9%BB%84%E9%81%93%E5%90%89%E6%97%A5-%E7%B4%AB%E8%96%87%E6%96%97%E6%95%B0-%E5%85%AB%E5%AD%97%E6%8E%92%E7%9B%98/id6803013826?uo=4" target="_blank" rel="noopener">黄历万年历-黄道吉日 紫薇斗数 八字排盘</a></h1>
+    <p class="meta">日程待办备忘录，传统节假日提醒 · 版本 9.1 · 更新于 2026-12-23</p>
+  </div>
+</div>
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Z9ixEDapBhVr3x-zi7fZHw/1179x2556bb.jpg" alt="黄历万年历-黄道吉日 紫薇斗数 八字排盘 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Mn60PxiVBQmNIYIQhtZRcg/1179x2556bb.jpg" alt="黄历万年历-黄道吉日 紫薇斗数 八字排盘 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/w80CCHlwZCi4pFZEoO1lCg/1179x2556bb.jpg" alt="黄历万年历-黄道吉日 紫薇斗数 八字排盘 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+<p class="app-desc">黄历万年历是一款在设备本地完成计算的农历通书。打开即可查看当日黄历、干支、宜忌、时辰与方位，也能对照国务院办公厅已公布的放假调休，并记下生日、纪念日和班次。不必注册账号，主要功能也不依赖实时网络。
+
+【黄历一页看懂】
+月、周、年三种方式选日期。当天同时看到公历、农历、干支、宜忌、时辰、胎神方位，以及放假、补班、三伏或数九。可以给日期标上重要、休假、出差，也可以写本地笔记、收藏和分享文字或日期图片。
+
+【实用工具箱】
+• 公农历转换：公历与农历双向换算  
+• 择日助手：按搬家、开业、嫁娶、出行、入宅等事由筛选未来日期（民俗参考）  
+• 调休放假：2025、2026、2027 年已公布的法定放假与补班  
+• 节日节气：传统节日与二十四节气，带倒计时  
+• 节气年历：按年浏览二十四节气  
+• 时辰对照：十二时辰与干支  
+• 方位罗盘：民俗方位与近七日变化（文字示意，不是传感器罗盘）  
+• 生肖冲合：六合、六冲对照  
+• 民俗寻物：传统方位文化参考，不得用于寻人或追踪  
+• 历法百科：结合当日黄历阅读  
+• 日子提醒：倒数日、生日、纪念日、行程；可每年重复，并可写入系统日历  
+• 排班打卡：自定义上班与休息循环，习惯按天勾选  
+• 本地笔记：按日期备忘，只保存在本机
+
+【桌面小组件】
+「今日摘要」「农历宜忌」「今日黄历」「吉时参考」「日子倒数」。可在「我的 → 小组件与通用设置」里开关内容，并调节文字大小和浅色 / 深色。
+
+【为什么选择】
+• 无需账号，核心查阅可离线使用  
+• 笔记、收藏、日子、排班和打卡都在本机，可自行清空  
+• 通知、通讯录、日历写入只在你点对应功能时才申请，可以拒绝  
+• 当前版本不接入广告与行为分析 SDK
+
+【重要说明】
+黄历宜忌、吉神方位、时辰参考、择日匹配、生肖冲合、民俗寻物、三伏数九均属于民俗文化资料展示，仅供学习与生活参考，不构成决策建议、医疗建议、投资建议或法律意见，亦不保证准确性或现实效用。调休日期依据国务院办公厅已公布的通知整理，单位安排可能不同。
+
+如需帮助，请发邮件至 jianfeng7890@126.com，或访问技术支持页面。</p>
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
+  <p class="footer-links"><a href="https://jiehoujian-privacy.surge.sh" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a href="https://jiehoujian-support.surge.sh" target="_blank" rel="noopener">支持</a></p>
+</footer>
+</main>
+</body>
+</html>

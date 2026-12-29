@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>文件管理-es文件浏览器·</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --card: #fffaf1;
+  --text: #2b241c;
+  --muted: #6d6256;
+  --line: rgba(92, 64, 40, 0.16);
+  --accent: #9c3b24;
+  --pine: #1e5c4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1814;
+    --card: #26211b;
+    --text: #f6efe4;
+    --muted: #cbbba8;
+    --line: rgba(246, 239, 228, 0.14);
+    --accent: #e39a72;
+    --pine: #8fcdb8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
+    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); margin: 0; }
+.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
+.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
+.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
+.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
+.app-footer p { margin: 4px 0; }
+.footer-links { margin-top: 18px !important; font-size: 15px; }
+.footer-links a { text-decoration: none; color: var(--pine); }
+.footer-links a:hover { text-decoration: underline; }
+.footer-links .sep { color: var(--muted); margin: 0 10px; }
+.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 640px) {
+  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+}
+.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+h1 .app-store-link { display: inline; }
+.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首页</a>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86-es%E6%96%87%E4%BB%B6%E6%B5%8F%E8%A7%88%E5%99%A8/id6800259293?uo=4" target="_blank" rel="noopener" aria-label="文件管理-es文件浏览器· App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/ef/d8/c7efd8a8-ac28-ec16-164c-bece7a83d061/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="文件管理-es文件浏览器· 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86-es%E6%96%87%E4%BB%B6%E6%B5%8F%E8%A7%88%E5%99%A8/id6800259293?uo=4" target="_blank" rel="noopener">文件管理-es文件浏览器·</a></h1>
+    <p class="meta">本地文件浏览传输，解压压缩文档查看文件夹管理工具 · 版本 4.0 · 更新于 2026-12-02</p>
+  </div>
+</div>
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/vrvjw15-ReCiSeBZsQMjGw/1179x2556bb.jpg" alt="文件管理-es文件浏览器· 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Z4onmNAQ07Sw4CgKu8tUsA/1179x2556bb.jpg" alt="文件管理-es文件浏览器· 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/neMz0qIGpxUB6q-OKzSpDw/1179x2556bb.jpg" alt="文件管理-es文件浏览器· 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+<p class="app-desc">这是一款面向日常整理的本地文件管理工具。导入、创建、转换与录音产生的内容，默认只保存在本机 App 沙盒文件库——不强制注册，也不把你的文件当成云盘素材。
+
+【本地沙盒文件库】
+• 浏览、搜索、列表/宫格切换，多选批量操作
+• 从文件选择器或相册导入（相册仅在你主动选择时读取）
+• 删除可先入废纸篓，降低误删风险；也可在设置中改为立即删除
+• 支持隐藏文件显示开关等常用整理习惯
+
+【压缩与格式转换】
+• ZIP 打包与解压，任务进度在「工具」页可查
+• 图片：JPEG / PNG / HEIC / WebP / PDF 等互转
+• 音视频：常见音频与 MP4 / MOV 等处理，支持提取音轨
+• 文本：纯文本、Markdown、HTML、RTF、CSV、JSON、XML，以及文本转 PDF
+• 全部在本地完成，方便离线使用
+
+【标记与找回】
+• 为文件打标签，按标签快速筛选
+• 适合资料、截图、备忘与项目素材分类
+
+【实用小工具】
+• 速记笔记：快速记下想法，导出多种格式
+• 语音备忘：本地录音保存为 M4A（麦克风仅用于该功能）
+• 剪贴板入库：把当前剪贴板文字或图片存进文件库
+• PDF 合并 / 拆页、图片拼接、文件信息查看
+• 安全抹除：覆写后再删除，降低残留风险
+
+【青石案头外观】
+• 雾岭、案头、素笺等多套主题
+• 界面克制清晰，适合长时间整理文件
+
+【隐私说明】
+• 不要求账号登录
+• 文件默认保存在本机沙盒，当前无自有云端同步
+• 相册、麦克风权限按功能按需申请，可在系统设置中关闭
+• 详情见应用内《隐私政策》与《个人信息收集清单》
+
+把该整理的文件放进匣子，把该留下的留在本机。</p>
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
+  <p class="footer-links"><a href="https://wenjianguanli-privacy.surge.sh" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a href="https://wenjianguanli-support.surge.sh" target="_blank" rel="noopener">支持</a></p>
+</footer>
+</main>
+</body>
+</html>

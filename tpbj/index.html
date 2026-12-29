@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GIMP - 图片编辑</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --card: #fffaf1;
+  --text: #2b241c;
+  --muted: #6d6256;
+  --line: rgba(92, 64, 40, 0.16);
+  --accent: #9c3b24;
+  --pine: #1e5c4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1814;
+    --card: #26211b;
+    --text: #f6efe4;
+    --muted: #cbbba8;
+    --line: rgba(246, 239, 228, 0.14);
+    --accent: #e39a72;
+    --pine: #8fcdb8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
+    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); margin: 0; }
+.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
+.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
+.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
+.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
+.app-footer p { margin: 4px 0; }
+.footer-links { margin-top: 18px !important; font-size: 15px; }
+.footer-links a { text-decoration: none; color: var(--pine); }
+.footer-links a:hover { text-decoration: underline; }
+.footer-links .sep { color: var(--muted); margin: 0 10px; }
+.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 640px) {
+  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+}
+.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+h1 .app-store-link { display: inline; }
+.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首页</a>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/gimp-%E5%9B%BE%E7%89%87%E7%BC%96%E8%BE%91/id6851710159?uo=4" target="_blank" rel="noopener" aria-label="GIMP - 图片编辑 App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/3a/00/f93a0015-a90c-72fd-76cb-84856ace562a/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="GIMP - 图片编辑 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/gimp-%E5%9B%BE%E7%89%87%E7%BC%96%E8%BE%91/id6851710159?uo=4" target="_blank" rel="noopener">GIMP - 图片编辑</a></h1>
+    <p class="meta">照片修图与图像合成，gimp编辑器，像素绘画，免费修图软件 · 版本 1.0 · 更新于 2026-12-26</p>
+  </div>
+</div>
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/7t5uM9gCxXRKTbVW-C7H3Q/1179x2556bb.jpg" alt="GIMP - 图片编辑 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/hh37H1HlDvCSuxaydXWWZA/1179x2556bb.jpg" alt="GIMP - 图片编辑 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/mMxY0-hta0kX6TnHA0Mpjg/1179x2556bb.jpg" alt="GIMP - 图片编辑 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+<p class="app-desc">图层工坊是一款在 iPhone 和 iPad 上本地运行的图层图像编辑工具。你可以新建画布，或从相册、文件、相机导入照片，再用图层、选区、画笔、调色和滤镜完成修图与合成。全部处理都在设备上完成，不需要注册账号，也不会把作品上传到服务器。
+
+【作品库】
+新建自定义宽高的画布，背景可选透明、白色、黑色或前景色。支持从相册导入、从文件导入和拍照导入。工程保存在本机，可再次打开或删除。
+
+【图层与蒙版】
+新建、复制、编组和删除图层，调整显示、锁定、不透明度和混合模式。支持图层蒙版、合并与拼合，方便把多张图叠在一起修改。
+
+【选区与抠图】
+提供矩形、椭圆、套索、魔棒、按颜色选择、前景选择和剪刀选择。选区可替换、添加、减去、相交，也可羽化。适合局部调色、清除背景或单独处理画面主体。
+
+【绘画与修饰】
+可用铅笔、画笔、喷枪、橡皮、油漆桶、渐变、克隆、修复、涂抹、减淡和加深等工具。支持前景色、背景色和取色器。Apple Pencil 压力可改变笔刷大小与不透明度。
+
+【调色】
+提供亮度对比度、曝光、色温、色相饱和度、色彩平衡、色阶、曲线、阴影高光、自动校正、通道混合、阈值、去色、棕褐等调整，并可用直方图查看画面。
+
+【滤镜】
+包含模糊、锐化、降噪、扭曲、光影、噪点、边缘、艺术效果、装饰和渲染类滤镜，可重复上次滤镜。
+
+【变换、文字与路径】
+支持移动、裁剪、旋转、缩放、切变、透视和翻转。可添加文字图层，也可绘制路径并描边、填充或转为选区。
+
+【导出】
+拼合结果可导出为 PNG、JPEG、HEIC、TIFF、GIF 或 PDF，并保存到相册或文件。
+
+【隐私】
+相册、相机和文件权限只在你主动导入、拍摄或保存时使用。应用不含广告和统计分析，工程与首选项只保存在本机。</p>
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
+  <p class="footer-links"><a href="https://tucenggongfang.surge.sh/privacy.html" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a href="https://tucenggongfang.surge.sh/support.html" target="_blank" rel="noopener">支持</a></p>
+</footer>
+</main>
+</body>
+</html>

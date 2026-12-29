@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CAD看图王 - dwg手机快速看图，看图纸软件</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --card: #fffaf1;
+  --text: #2b241c;
+  --muted: #6d6256;
+  --line: rgba(92, 64, 40, 0.16);
+  --accent: #9c3b24;
+  --pine: #1e5c4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1814;
+    --card: #26211b;
+    --text: #f6efe4;
+    --muted: #cbbba8;
+    --line: rgba(246, 239, 228, 0.14);
+    --accent: #e39a72;
+    --pine: #8fcdb8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
+    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); margin: 0; }
+.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
+.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
+.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
+.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
+.app-footer p { margin: 4px 0; }
+.footer-links { margin-top: 18px !important; font-size: 15px; }
+.footer-links a { text-decoration: none; color: var(--pine); }
+.footer-links a:hover { text-decoration: underline; }
+.footer-links .sep { color: var(--muted); margin: 0 10px; }
+.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 640px) {
+  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+}
+.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+h1 .app-store-link { display: inline; }
+.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首页</a>
+
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/cad%E7%9C%8B%E5%9B%BE%E7%8E%8B-dwg%E6%89%8B%E6%9C%BA%E5%BF%AB%E9%80%9F%E7%9C%8B%E5%9B%BE-%E7%9C%8B%E5%9B%BE%E7%BA%B8%E8%BD%AF%E4%BB%B6/id6845966987?uo=4" target="_blank" rel="noopener" aria-label="CAD看图王 - dwg手机快速看图，看图纸软件 App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/cb/e9/47cbe933-d0df-95e6-2d82-0c930cc010d1/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="CAD看图王 - dwg手机快速看图，看图纸软件 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/cad%E7%9C%8B%E5%9B%BE%E7%8E%8B-dwg%E6%89%8B%E6%9C%BA%E5%BF%AB%E9%80%9F%E7%9C%8B%E5%9B%BE-%E7%9C%8B%E5%9B%BE%E7%BA%B8%E8%BD%AF%E4%BB%B6/id6845966987?uo=4" target="_blank" rel="noopener">CAD看图王 - dwg手机快速看图，看图纸软件</a></h1>
+    <p class="meta">CAD看图，CAD软件，cad手机看图，手机CAD，图纸测量 · 版本 1.0.2 · 更新于 2026-12-18</p>
+  </div>
+</div>
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/H0XvWZ6I_2Mc8PrHo1jiVg/1179x2556bb.jpg" alt="CAD看图王 - dwg手机快速看图，看图纸软件 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/UBd-yjKtnnwL3f8FpVoC6w/1179x2556bb.jpg" alt="CAD看图王 - dwg手机快速看图，看图纸软件 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/lTPT4Jq2P_Xj4NWCR40vRg/1179x2556bb.jpg" alt="CAD看图王 - dwg手机快速看图，看图纸软件 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+<p class="app-desc">CAD看图王在这台设备上绘制和编辑二维矢量图。没有网络也能完成绘图、标注、测量、导入和导出，图纸保存在本机，不上传。
+
+可以绘制直线、多段线、矩形、圆、圆弧、椭圆和多边形，也可以在图上写文字。修改工具包括移动、复制、旋转、缩放、镜像、偏移和修剪。测量可得到距离、面积、周长、角度、半径、直径和坐标，并在图上添加标注。
+
+图层支持显示、隐藏、锁定和单独显示。新建图纸可以选择建筑、结构、室内、给排水、机械或电气，也可以从这些类型的模板开始。单位可选毫米、厘米、米和英寸。捕捉支持网格、对象捕捉、正交和 45° 极轴，并可设置出图比例。
+
+导入时读取你点选的 DXF。DWG 只识别文件头里的版本，以及文件内部夹带的 DXF 图形；压缩的二进制图元无法解析时会提示失败。本应用不保证与桌面制图软件在显示、字体和标注样式上一致。导出可生成 DXF、PDF 图框和工程量文本，发给哪个应用由你在系统分享面板里决定。
+
+图纸保存在本机目录 MoxianDrawings，可在「文件」App 中打开，每张图一个文件夹。没有账号，也没有云端备份。删除图纸、卸载应用或抹掉设备后，无法从本应用找回。
+
+图上的长度和面积只按当前图纸的几何与单位计算，表示的是图上的数，不是现场实测，不能单独作为施工放线、验收、报价或结算的依据。
+
+本应用不申请相册、相机、麦克风、定位、通讯录和跨应用跟踪。支持 iPhone 和 iPad。
+</p>
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
+  <p class="footer-links"><a href="https://cadhuaban.surge.sh/privacy.html" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a href="https://cadhuaban.surge.sh/support.html" target="_blank" rel="noopener">支持</a></p>
+</footer>
+</main>
+</body>
+</html>

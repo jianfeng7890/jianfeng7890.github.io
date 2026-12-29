@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>小巧手工具箱-多种实用工具聚合</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --card: #fffaf1;
+  --text: #2b241c;
+  --muted: #6d6256;
+  --line: rgba(92, 64, 40, 0.16);
+  --accent: #9c3b24;
+  --pine: #1e5c4c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #1b1814;
+    --card: #26211b;
+    --text: #f6efe4;
+    --muted: #cbbba8;
+    --line: rgba(246, 239, 228, 0.14);
+    --accent: #e39a72;
+    --pine: #8fcdb8;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
+    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
+p { color: var(--muted); }
+a { color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); margin: 0; }
+.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
+.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
+.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
+.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
+.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
+.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
+.app-footer p { margin: 4px 0; }
+.footer-links { margin-top: 18px !important; font-size: 15px; }
+.footer-links a { text-decoration: none; color: var(--pine); }
+.footer-links a:hover { text-decoration: underline; }
+.footer-links .sep { color: var(--muted); margin: 0 10px; }
+.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
+@media (max-width: 640px) {
+  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
+}
+.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
+h1 .app-store-link { display: inline; }
+.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">返回首頁</a>
+<div class="lang-switch"><select id="lang" aria-label="语言"><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select></div>
+<div class="app-hero">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/%E5%B0%8F%E5%B7%A7%E6%89%8B%E5%B7%A5%E5%85%B7%E7%AE%B1-%E5%A4%9A%E7%A7%8D%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7%E8%81%9A%E5%90%88/id1570775953?uo=4" target="_blank" rel="noopener" aria-label="小巧手工具箱-多种实用工具聚合 App Store">
+    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/c2/91/6c/c2916c74-057f-8f28-750d-6ffed198d16c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg" alt="小巧手工具箱-多种实用工具聚合 图标" referrerpolicy="no-referrer"/>
+  </a>
+  <div class="app-hero__body">
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/%E5%B0%8F%E5%B7%A7%E6%89%8B%E5%B7%A5%E5%85%B7%E7%AE%B1-%E5%A4%9A%E7%A7%8D%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7%E8%81%9A%E5%90%88/id1570775953?uo=4" target="_blank" rel="noopener">小巧手工具箱-多种实用工具聚合</a></h1>
+    <p class="meta">更简单好用的工具app · 版本 1.3 · 更新於 2021-06-24</p>
+  </div>
+</div>
+<div class="shot-grid">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/G2IFuAigY9G53SHUfODJ0g/1242x2688bb.jpg" alt="小巧手工具箱-多种实用工具聚合 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/_pX1Eu_qcIss225Q21fRLA/1242x2688bb.jpg" alt="小巧手工具箱-多种实用工具聚合 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/NurHkxSGXRVB2MT0UXsdhA/1242x2688bb.jpg" alt="小巧手工具箱-多种实用工具聚合 截图" loading="lazy" referrerpolicy="no-referrer"/>
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/44sIlGxh1vm2b7u-C7Ueyg/1242x2688bb.jpg" alt="小巧手工具箱-多种实用工具聚合 截图" loading="lazy" referrerpolicy="no-referrer"/>
+</div>
+<p class="app-desc">一款聚合诸多工具的多合一效率工具，为效率控和工具党打造的实用小工具集合，丰富简洁易用的小工具为您节省时间提升效率。
+
+【网络测速：Wi-FI/4G/5G网络测速】
+为您提供快速专业的网络测速服务，支持各大运营商测速；支持Wi-Fi测速、4G/5G的网络检测，详细展示测速结果：延迟、上传、下载。轻轻一点即可全面了解您的网络连接状态。
+
+【测量工具：随时随地测量】
+通过直尺测量，您可将 iPhone 或 iPad 用作卷尺，它可让您快速测量真实物体的尺寸，还可以自动提供矩形物体的尺寸。量角器，可以通过相机拍摄测量，获取物体角度的小工具。
+
+还有各种实用小工具，等你来体验~~~~</p>
+<footer class="app-footer">
+  <h2>聯絡我們</h2>
+  <p>如有問題、反饋或需要幫助，請聯繫：</p>
+  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
+  <p class="footer-links"><a href="https://docs.qq.com/doc/DRU1HZlVCdkdQWUdl" target="_blank" rel="noopener">隱私</a><span class="sep">·</span><a href="https://docs.qq.com/doc/DRW93UFVpcHhjZm50" target="_blank" rel="noopener">支持</a></p>
+</footer>
+</main>
+<script>
+document.getElementById("lang").value = "zh-Hant";
+document.getElementById("lang").addEventListener("change", function () {
+  location.href = this.value === "zh-Hant" ? "index-zh-Hant.html" : "index.html";
+});
+</script>
+</body>
+</html>
