@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>节候笺 · 技术支持</title>
+  <style>
+    :root {
+      --parchment: #FCF8F2;
+      --ink: #4A2E24;
+      --muted: #8B7366;
+      --brick: #B84D3E;
+      --forest: #699672;
+      --line: #D9CDC0;
+      --card: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--parchment);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .brand {
+      color: var(--brick);
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      margin: 0 0 10px;
+    }
+    p, li { font-size: 15px; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 1.2em; margin: 0 0 12px; }
+    .faq h3 {
+      font-size: 16px;
+      margin: 20px 0 6px;
+    }
+    .faq h3:first-child { margin-top: 0; }
+    a { color: var(--brick); }
+    .contact {
+      display: inline-block;
+      background: rgba(184, 77, 62, 0.12);
+      color: var(--brick);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="brand">节候笺 · 本地通书与节候查阅</p>
+    <h1>技术支持</h1>
+    <p class="meta">版本 1.0　·　生活方式 · 日历与传统文化工具</p>
+
+    <div class="card">
+      <h2>如何获得帮助</h2>
+      <p>使用过程中如遇问题，请通过以下方式联系我们，并尽量说明系统版本与复现步骤：</p>
+      <ul>
+        <li>发送邮件至 <a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></li>
+        <li>通过 App Store 产品页的「App 支持」或开发者联系方式反馈</li>
+      </ul>
+      <p><a class="contact" href="mailto:jianfeng7890@126.com">联系技术支持</a></p>
+    </div>
+
+    <div class="card faq">
+      <h2>常见问题</h2>
+
+      <h3>需要联网才能用吗？</h3>
+      <p>黄历、节气、择日、时辰、方位、笔记等核心功能可在本地完成。一般查阅不依赖实时网络；系统分享、评分等系统能力除外。</p>
+
+      <h3>会收集账号信息吗？</h3>
+      <p>不要求注册。笔记、收藏、日子提醒、排班和打卡都保存在本机，可在「我的」中清空。这些内容不会上传到开发者服务器。</p>
+
+      <h3>调休放假的日期从哪里来？</h3>
+      <p>2025、2026、2027 年按国务院办公厅已公布的放假调休通知整理。未公布的年份不会编造。单位自己的放假安排可能不同，表内日期只供对照。</p>
+
+      <h3>日子提醒和通讯录生日会上传吗？</h3>
+      <p>不会。只有你点「从通讯录导入生日」时才会读取姓名和生日，结果只存在本机。写入系统日历也只在你主动把某一条日子写入时发生，而且不读取已有日程。提醒由系统通知在本机发出。</p>
+
+      <h3>会强制申请敏感权限吗？</h3>
+      <p>不会强制申请相机、麦克风或精确位置。通知、通讯录和写入系统日历只在你主动使用对应功能时申请，可以拒绝。</p>
+
+      <h3>桌面小组件如何添加？</h3>
+      <p>长按桌面空白处 → 编辑 → 添加小组件 → 搜索「节候笺」并添加。</p>
+
+      <h3>宜忌结果为何与其他通书不同？</h3>
+      <p>传统通书流派与算法细节不一。本应用使用本地简化规则，和某一特定通书馆的条目可能不同。</p>
+
+      <h3>如何反馈问题？</h3>
+      <p>请通过 App Store 产品页的「App 支持」或发送邮件至 <a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a>，并说明系统版本与复现步骤。</p>
+    </div>
+
+    <div class="card">
+      <h2>功能概览</h2>
+      <ul>
+        <li>黄历宜忌、干支、公历与农历对照（本地计算）</li>
+        <li>法定调休放假、节日节气、三伏与数九</li>
+        <li>择日、节气年历、时辰、方位罗盘、生肖冲合、四柱排盘、紫微排盘（本机计算）</li>
+        <li>日子提醒、生日导入、排班与习惯打卡</li>
+        <li>本地笔记与收藏，桌面小组件（含日子倒数）</li>
+      </ul>
+      <p>隐私政策：<a href="https://jianfeng7890.github.io/jiehoujq/privacy.html">https://jianfeng7890.github.io/jiehoujq/privacy.html</a></p>
+    </div>
+  </div>
+</body>
+</html>
