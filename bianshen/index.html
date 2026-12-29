@@ -1,138 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hans">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>伪音变声器-语音聊天变声器</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伪音变声器 · Fake Voice</title>
 <style>
-:root {
-  color-scheme: light;
-  --bg: #f4efe4;
-  --card: #fffaf1;
-  --text: #2b241c;
-  --muted: #6d6256;
-  --line: rgba(92, 64, 40, 0.16);
-  --accent: #9c3b24;
-  --pine: #1e5c4c;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --bg: #1b1814;
-    --card: #26211b;
-    --text: #f6efe4;
-    --muted: #cbbba8;
-    --line: rgba(246, 239, 228, 0.14);
-    --accent: #e39a72;
-    --pine: #8fcdb8;
-  }
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", serif;
-  background:
-    radial-gradient(circle at 12% 0%, rgba(156, 59, 36, 0.10), transparent 36%),
-    radial-gradient(circle at 90% 8%, rgba(30, 92, 76, 0.12), transparent 32%),
-    var(--bg);
-  color: var(--text);
-  line-height: 1.7;
-}
-main { max-width: 860px; margin: 0 auto; padding: 48px 22px 64px; }
-h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: 0.02em; }
-p { color: var(--muted); }
-a { color: var(--accent); }
-.meta { font-size: 14px; color: var(--muted); margin: 0; }
-.app-hero { display: flex; gap: 18px; align-items: center; margin-bottom: 28px; }
-.app-icon { width: 96px; height: 96px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--card); flex: 0 0 auto; box-shadow: 0 10px 24px rgba(70, 42, 24, 0.08); }
-.app-icon img { width: 100%; height: 100%; display: block; object-fit: cover; }
-.shot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.shot-grid img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); background: var(--card); }
-.app-desc { margin: 32px 0 0; font-size: 16px; color: var(--text); white-space: pre-wrap; }
-.app-footer { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; }
-.app-footer h2 { font-size: 18px; margin: 0 0 8px; }
-.app-footer p { margin: 4px 0; }
-.footer-links { margin-top: 18px !important; font-size: 15px; }
-.footer-links a { text-decoration: none; color: var(--pine); }
-.footer-links a:hover { text-decoration: underline; }
-.footer-links .sep { color: var(--muted); margin: 0 10px; }
-.lang-switch { display: flex; justify-content: flex-end; margin-bottom: 18px; }
-.lang-switch select { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; }
-@media (max-width: 640px) {
-  .shot-grid { grid-template-columns: 1fr; max-width: 280px; margin: 0 auto; }
-}
-.app-store-link { color: inherit; text-decoration: none; cursor: pointer; display: block; }
-h1 .app-store-link { display: inline; }
-.back { display: inline-block; margin-bottom: 22px; color: var(--pine); text-decoration: none; font-size: 14px; }
+  :root { color-scheme: dark; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","PingFang TC","Noto Sans CJK SC",sans-serif; background:#0d141c; color:#e7f2f7; line-height:1.7; }
+  .wrap { max-width:760px; margin:0 auto; padding:28px 20px 64px; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:16px; border-bottom:1px solid #1f3344; padding-bottom:16px; margin-bottom:28px; }
+  .brand { font-size:22px; font-weight:700; color:#38d3c2; text-decoration:none; }
+  select { background:#142230; color:#e7f2f7; border:1px solid #2b465c; border-radius:8px; padding:6px 10px; font-size:14px; }
+  h1 { font-size:26px; margin:0 0 12px; }
+  h2 { font-size:18px; color:#5cd9ef; margin:24px 0 8px; }
+  p, li { color:#c7dae5; font-size:15px; }
+  a { color:#38d3c2; }
+  .card { background:#131f2b; border:1px solid #1f3344; border-radius:14px; padding:18px 20px; margin:16px 0; }
+  nav { margin-top:28px; display:flex; gap:18px; font-size:14px; }
+  footer { margin-top:40px; font-size:13px; color:#7f9bb0; }
 </style>
 </head>
 <body>
-<main>
-<a class="back" href="../">返回首页</a>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./index.html"><span data-lang="zh-Hans">伪音变声器</span><span data-lang="zh-Hant">偽音變聲器</span><span data-lang="en">Fake Voice</span></a>
+    <select id="lang-select" aria-label="Language">
+      <option value="zh-Hans">简体中文</option>
+      <option value="zh-Hant">繁體中文</option>
+      <option value="en">English</option>
+    </select>
+  </header>
 
-<div class="app-hero">
-  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/%E4%BC%AA%E9%9F%B3%E5%8F%98%E5%A3%B0%E5%99%A8-%E8%AF%AD%E9%9F%B3%E8%81%8A%E5%A4%A9%E5%8F%98%E5%A3%B0%E5%99%A8/id6797557420?uo=4" target="_blank" rel="noopener" aria-label="伪音变声器-语音聊天变声器 App Store">
-    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/aa/59/a6aa595f-3cd2-4362-6dd6-6c0e39778852/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg" alt="伪音变声器-语音聊天变声器 图标" referrerpolicy="no-referrer"/>
-  </a>
-  <div class="app-hero__body">
-    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/%E4%BC%AA%E9%9F%B3%E5%8F%98%E5%A3%B0%E5%99%A8-%E8%AF%AD%E9%9F%B3%E8%81%8A%E5%A4%A9%E5%8F%98%E5%A3%B0%E5%99%A8/id6797557420?uo=4" target="_blank" rel="noopener">伪音变声器-语音聊天变声器</a></h1>
-    <p class="meta">海量音色随意变声 · 版本 3.0 · 更新于 2026-12-18</p>
-  </div>
+<div data-lang="zh-Hans">
+  <h1>伪音变声器 3.1 — 本地实时变声与创意配音</h1>
+  <div class="card"><p>声音落下，余韵还在。伪音变声器是一款全程在设备本地运行的 iOS / iPadOS 娱乐变声器，支持实时变声、文件导入、波形裁剪与去掉中间、原声/变声对比、一人多角配音、回声叠声、声音卡片及 16 条离线语音短句。</p>
+  <p>使用范围：仅在本 App 内处理与播放音频，不会、也无法修改微信、游戏、电话或其他应用的麦克风输入。</p></div>
 </div>
-<div class="shot-grid">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/nHBu9_H2-0rqBZBE52Uekg/1242x2688bb.jpg" alt="伪音变声器-语音聊天变声器 截图" loading="lazy" referrerpolicy="no-referrer"/>
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Q1PrSWoziGjtJxjgB_wKYw/1242x2688bb.jpg" alt="伪音变声器-语音聊天变声器 截图" loading="lazy" referrerpolicy="no-referrer"/>
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/qhDsePYe19W8fHCxxSQQhQ/1242x2688bb.jpg" alt="伪音变声器-语音聊天变声器 截图" loading="lazy" referrerpolicy="no-referrer"/>
+<div data-lang="zh-Hant" style="display:none">
+  <h1>偽音變聲器 3.1 — 本機即時變聲與創意配音</h1>
+  <div class="card"><p>聲音落下，餘韻還在。偽音變聲器是一款全程在裝置本機執行的 iOS / iPadOS 娛樂變聲器，支援即時變聲、檔案匯入、波形裁剪與去掉中間、原聲/變聲對比、一人多角配音、迴響疊聲、聲音卡片及 16 條離線語音短句。</p>
+  <p>使用範圍：僅在本 App 內處理與播放音訊，不會、也無法修改微信、遊戲、電話或其他應用的麥克風輸入。</p></div>
 </div>
-<p class="app-desc">这是一款专注本地处理的娱乐变声器。
-
-声音落下，余韵还在——无论是实时变声试听、录完再改音色，还是把文字变成有趣配音，余响都在你的设备上完成，不上传语音，不强制登录。
-
-【实时变声】
-• 麦克风采集，耳机低延迟监听
-• 内置多款预设：沉稳男声、明亮女声、俏皮少女、醇厚大叔、机械声、怪兽声、电音声、空灵声
-• 可微调音调、氛围与强度，快速找到想要的听感
-• 未戴耳机时提供防啸叫提示，更安心试听
-
-【录音工坊】
-• 录制原声，切换效果反复试听
-• 支持基础裁剪
-• 保存为 M4A，并可导出 WAV
-• 通过系统分享面板发给好友或导入其他 App
-
-【文字配音】
-• 输入中文文案，选用系统中文声音
-• 同一套变声效果链，让配音也有角色感
-• 试听、保存到作品库，随时分享
-
-【场景与语音包】
-• 电音、整蛊、温柔、播报等场景快捷入口（均在本 App 内播放）
-• 内置搞笑 / 竞技 / 聊天 / 主播短句，试听、收藏、快捷播放
-• 素材随 App 打包，无需联网下载
-
-【我的作品与收藏】
-• 管理录音、配音与导出作品
-• 收藏常用预设与短句
-• 支持重命名、分享与删除
-
-【隐私承诺】
-• 实时变声、录音、文字配音与作品保存均在本机完成
-• 不将语音、文字或作品上传至开发者服务器
-• 不含广告 SDK，不做跨应用追踪
-• 剪贴板仅在你主动「粘贴」时读取
-
-温馨提示：
-余响仅在本 App 内处理与播放音频，不会、也无法修改微信、游戏或其他应用的麦克风输入。请勿将本应用理解为系统级通话/游戏变声工具。实时变声建议佩戴有线或蓝牙耳机使用。
-
-联系我们：limingjobs1@126.com
-隐私政策：https://yuxiang-legal.surge.sh/privacy.html
-帮助支持：https://yuxiang-legal.surge.sh/support.html</p>
-<footer class="app-footer">
-  <h2>联系我们</h2>
-  <p>如有问题、反馈或需要帮助，请联系：</p>
-  <p><a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p>
-  <p class="footer-links"><a href="https://yuxiang-legal.surge.sh/privacy.html" target="_blank" rel="noopener">隐私</a><span class="sep">·</span><a href="https://yuxiang-legal.surge.sh/support.html" target="_blank" rel="noopener">支持</a></p>
-</footer>
-</main>
+<div data-lang="en" style="display:none">
+  <h1>Fake Voice 3.1 — On-Device Voice Changer &amp; Studio</h1>
+  <div class="card"><p>Voice falls, resonance remains. Fake Voice is an on-device entertainment voice changer for iPhone, iPad, and iPhone Duo featuring live presets, audio file import, waveform trimming (keep range or remove middle), original vs. effect comparison, multi-cast text-to-speech, resonance echo layers, sound cards, and 16 offline clips.</p>
+  <p>Scope: Audio is processed and played inside Fake Voice only. It does not and cannot modify microphone input for WeChat, games, phone calls, or other apps.</p></div>
+</div>
+  <div data-lang="zh-Hans"><div class="card"><p>联系我们：<a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p></div></div>
+  <div data-lang="zh-Hant" style="display:none"><div class="card"><p>聯繫我們：<a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p></div></div>
+  <div data-lang="en" style="display:none"><div class="card"><p>Contact: <a href="mailto:jianfeng7890@126.com">jianfeng7890@126.com</a></p></div></div>
+  <nav>
+    <a href="./index.html"><span data-lang="zh-Hans">首页</span><span data-lang="zh-Hant">首頁</span><span data-lang="en">Home</span></a>
+    <a href="./privacy.html"><span data-lang="zh-Hans">隐私政策</span><span data-lang="zh-Hant">隱私政策</span><span data-lang="en">Privacy Policy</span></a>
+    <a href="./support.html"><span data-lang="zh-Hans">帮助与支持</span><span data-lang="zh-Hant">幫助與支援</span><span data-lang="en">Support</span></a>
+  </nav>
+  <footer>© 2026 Fake Voice · v3.1 (Updated 2026-12-29)</footer>
+</div>
+<script>
+(function(){
+  var sel = document.getElementById('lang-select');
+  var saved = localStorage.getItem('yuxiang_lang') || 'zh-Hans';
+  if (['zh-Hans','zh-Hant','en'].indexOf(saved) === -1) saved = 'zh-Hans';
+  function apply(lang){
+    document.documentElement.lang = lang;
+    sel.value = lang;
+    localStorage.setItem('yuxiang_lang', lang);
+    document.querySelectorAll('[data-lang]').forEach(function(el){
+      el.style.display = (el.getAttribute('data-lang') === lang) ? '' : 'none';
+    });
+  }
+  sel.addEventListener('change', function(){ apply(sel.value); });
+  apply(saved);
+})();
+</script>
 </body>
 </html>
